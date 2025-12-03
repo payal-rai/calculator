@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-[#22252d] bg-white">
+    <div class="flex justify-center h-screen items-center ">
+        <div class="h-[80vh] w-[250px] rounded-[20px] bg-white overflow-hidden  text-white">
+            <div class="bg-[#22252d] h-[39.7%] pt-2 px-4">
+                <div class="flex text-white justify-between items-center text-[12px]">
+                    <span>9:41</span>
+                    <div>
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                </div>
+                <div class="py-2 px-4">
+                    <div class="text-center">
+                        calculator
+                    </div>
+                    <div id="display" class="text-2xl h-[130px] flex items-end justify-end">
+
+                    </div>
+                </div>
+
+            </div>
+            <div class="h-[0.3%] bg-linear-to-r from-[#f0f0f0] to-[#aaf0f0] "></div>
+
+
+            <div class="bg-[#2a2d35] h-[60%] py-2 px-4 grid grid-cols-4">
+                <button class="text-[#f0a855]" onclick="cls()">c</button>
+                <button class="text-[#aaf0f0]">( )</button>
+                <button class="text-[#aaf0f0]" onclick="dis('%')">%</button>
+                <button class="text-[#aaf0f0]"  onclick="dis('/')"><i class="fa-solid fa-divide"></i></button>
+
+                <button class="" onclick="dis(1)">1</button>
+                <button class="" onclick="dis(2)">2</button>
+                <button class="" onclick="dis(3)">3</button>
+                <button class="text-[#aaf0f0]" onclick="dis('*')">x</button>
+
+                <button class="" onclick="dis(4)">4</button>
+                <button class="" onclick="dis(5)">5</button>
+                <button class="" onclick="dis(6)">6</button>
+                <button class="text-[#aaf0f0]" onclick="dis('+')">+</button>
+
+                <button class="" onclick="dis(7)">7</button>
+                <button class="" onclick="dis(8)">8</button>
+                <button class="" onclick="dis(9)">9</button>
+                <button class="text-[#aaf0f0]" onclick="dis('-')">-</button>
+
+                <button class="" onclick="dis('.')">.</button>
+                <button class="" onclick="dis(0)">0</button>
+                <button class="" onclick="dis('000')">000</button>
+                <button class="  bg-linear-to-t  from-[#02d6d3]] to-[#02d6d3] rounded-[20px] text-[#aaf0f0]"onclick="calculate('.')">=</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="/js/calculator.js"></script>
+</body>
+
+</html>
